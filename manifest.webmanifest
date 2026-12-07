@@ -1,0 +1,13 @@
+{
+  "name": "LUMEN — Interactive Photography Studio",
+  "short_name": "LUMEN",
+  "description": "A photography simulator and academy based on the Canon EOS 1100D.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121214",
+  "theme_color": "#121214",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
